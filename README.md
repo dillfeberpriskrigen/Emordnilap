@@ -1,0 +1,1 @@
+This "project" is primarily for fun. I wanted to find emordnilaps because I wanted to figure out if it was possible to make a poem or story that changed into a new poem or story when the words were reversed. 
